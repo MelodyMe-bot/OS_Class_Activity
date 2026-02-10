@@ -1,0 +1,15 @@
+  261  ./shm-producer
+  262  cd ..
+  263  ls
+  264  cd MQ-IPC
+  265  gcc -o sender sender.c -lrt
+  266  ./sender
+  267  cd ..
+  268  cd class_activity3
+  269  cd ..
+  270  mkdir class_activity2
+  271  cd class_activity2
+  272  nano forkchild.c
+  273  gcc -o forkchild forkchild.c
+  274  ./forkchild > result_forkchild.txt
+  275  history | tail -n 15 > command_used_forkchild.txt
